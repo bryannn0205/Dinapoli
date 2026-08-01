@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dinapoli",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["--yes", "serve", "-l", "4321", "C:/Users/Bryan/Pictures/Dinapoli"],
+      "port": 4321
+    }
+  ]
+}

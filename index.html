@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#241A15">
+
+<title>Di Napoli Sabores — Sorveteria e Cafeteria Artesanal desde 1987</title>
+<meta name="description" content="Sorvetes, cafés e sobremesas artesanais feitos todos os dias na casa. Tradição italiana desde 1987. Peça pelo WhatsApp ou visite nossa loja.">
+<link rel="canonical" href="https://dinapolisabores.com.br/">
+
+<!-- Open Graph / redes sociais -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Di Napoli Sabores">
+<meta property="og:title" content="Di Napoli Sabores — Sorveteria e Cafeteria Artesanal desde 1987">
+<meta property="og:description" content="Sorvetes, cafés e sobremesas artesanais feitos todos os dias na casa. Tradição italiana desde 1987.">
+<meta property="og:image" content="img/hero-capuccino.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Fontes: pré-conexão + carregamento não bloqueante -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600&display=swap"></noscript>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" as="image" href="img/hero-capuccino.webp" type="image/webp" fetchpriority="high">
+</head>
+<body>
+
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============ TOPBAR ============ -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <span class="topbar__item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      Aberto hoje até 22h
+    </span>
+    <span class="topbar__sep topbar__item--hide-sm" aria-hidden="true"></span>
+    <span class="topbar__item topbar__item--hide-sm">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+      Entrega em toda a região
+    </span>
+    <span class="topbar__sep topbar__item--hide" aria-hidden="true"></span>
+    <span class="topbar__item topbar__item--hide">Tradição artesanal desde 1987</span>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+
+    <a href="#" class="logo" aria-label="Di Napoli Sabores — página inicial">
+      <span class="logo__main">Di Napoli</span>
+      <span class="logo__sub">Sabores</span>
+    </a>
+
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="nav__link" href="#sobre">Sobre</a>
+      <a class="nav__link" href="#cardapio">Cardápio</a>
+      <a class="nav__link" href="#processo">Como fazemos</a>
+      <a class="nav__link" href="#depoimentos">Avaliações</a>
+      <a class="nav__link" href="#contato">Contato</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="icon-btn icon-btn--search" aria-label="Buscar no cardápio">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+
+      <a class="btn btn--brand" href="#pedido">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        Fazer pedido
+      </a>
+
+      <button class="icon-btn nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- ============ DRAWER MOBILE ============ -->
+<div class="drawer-scrim" id="drawerScrim" hidden></div>
+
+<aside class="drawer" id="drawer" aria-label="Menu de navegação" aria-hidden="true">
+  <div class="drawer__top">
+    <span class="logo">
+      <span class="logo__main">Di Napoli</span>
+      <span class="logo__sub">Sabores</span>
+    </span>
+    <button class="icon-btn" id="drawerClose" aria-label="Fechar menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+
+  <nav class="drawer__nav" aria-label="Navegação mobile">
+    <a class="drawer__link" href="#sobre">Sobre<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="drawer__link" href="#cardapio">Cardápio<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="drawer__link" href="#processo">Como fazemos<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="drawer__link" href="#depoimentos">Avaliações<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="drawer__link" href="#contato">Contato<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </nav>
+
+  <div class="drawer__foot">
+    <a class="btn btn--brand btn--block btn--lg" href="#pedido">Fazer pedido</a>
+    <p class="drawer__meta">Aberto hoje até 22h · Entrega em toda a região</p>
+  </div>
+</aside>
+
+<main id="conteudo">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container hero__grid">
+
+      <div class="hero__content">
+
+        <div class="hero__badge" data-reveal>
+          <span class="stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+          </span>
+          <span><b>4,9</b> de 5 — avaliações reais</span>
+          <span class="hero__badge-tag">37 anos</span>
+        </div>
+
+        <h1 class="display hero__title" data-reveal style="--reveal-delay:80ms">
+          O sabor que a sua<br>
+          cidade <em>reconhece</em>
+        </h1>
+
+        <p class="lead hero__lead" data-reveal style="--reveal-delay:160ms">
+          Sorvetes, cafés e sobremesas produzidos à mão, todos os dias, na nossa
+          própria cozinha. Sem atalhos, sem conservantes — só a receita que a
+          família Di Napoli aperfeiçoa desde 1987.
+        </p>
+
+        <div class="hero__cta" data-reveal style="--reveal-delay:240ms">
+          <a class="btn btn--brand btn--lg" href="#cardapio">
+            Ver o cardápio
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--ghost btn--lg" href="#pedido">Pedir pelo WhatsApp</a>
+        </div>
+
+        <ul class="hero__trust" data-reveal style="--reveal-delay:320ms">
+          <li class="hero__trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a8 8 0 0 1-8-8c0-6 8-11 8-11s8 5 8 11a8 8 0 0 1-8 8Z"/></svg>
+            <span>Produção<br>100% própria</span>
+          </li>
+          <li class="hero__trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.5 8.5 8 11 4.5-2.5 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>Sem corantes<br>ou conservantes</span>
+          </li>
+          <li class="hero__trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10a8 8 0 0 1 16 0v10"/><path d="M2 20h20"/><path d="M8 6.5C8 4 12 2 12 2s4 2 4 4.5"/></svg>
+            <span>Feito fresco<br>todos os dias</span>
+          </li>
+        </ul>
+
+      </div>
+
+      <div class="hero__media" data-reveal style="--reveal-delay:120ms">
+        <figure class="hero__shot hero__shot--a">
+          <picture>
+            <source srcset="img/hero-capuccino.webp" type="image/webp">
+            <img src="img/hero-capuccino.png" alt="Cappuccino cremoso servido em copo de vidro com doce de leite" width="684" height="652" fetchpriority="high" decoding="async">
+          </picture>
+        </figure>
+        <figure class="hero__shot hero__shot--b">
+          <picture>
+            <source srcset="img/hero-affogato.webp" type="image/webp">
+            <img src="img/hero-affogato.png" alt="Affogato Di Napoli com sorvete e café espresso" width="484" height="547" decoding="async">
+          </picture>
+        </figure>
+        <figure class="hero__shot hero__shot--c">
+          <picture>
+            <source srcset="img/hero-chocolate-quente.webp" type="image/webp">
+            <img src="img/hero-chocolate-quente.png" alt="Chocolate quente com marshmallow e canela" width="705" height="657" decoding="async">
+          </picture>
+        </figure>
+        <div class="hero__stamp" aria-hidden="true"><span>1987</span>desde</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marqueeTrack">
+      <span class="marquee__item">Gelato artesanal</span>
+      <span class="marquee__item">Café espresso</span>
+      <span class="marquee__item">Waffles na chapa</span>
+      <span class="marquee__item">Milkshakes cremosos</span>
+      <span class="marquee__item">Tortas da casa</span>
+      <span class="marquee__item">Açaí batido na hora</span>
+    </div>
+  </div>
+
+  <!-- ============ SOBRE ============ -->
+  <section class="section about" id="sobre">
+    <div class="container about__grid">
+
+      <div class="about__media" data-reveal>
+        <figure class="about__frame">
+          <picture>
+            <source srcset="img/equipe-di-napoli.webp" type="image/webp">
+            <img src="img/equipe-di-napoli.png"
+                 alt="Equipe da Di Napoli Sabores reunida no salão da loja"
+                 width="1171" height="896" loading="lazy" decoding="async">
+          </picture>
+          <figcaption class="about__caption">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg>
+            <span>A família e o time que faz tudo acontecer, todos os dias.</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="about__text" data-reveal style="--reveal-delay:120ms">
+        <span class="eyebrow">Nossa história</span>
+        <h2 class="h2">Três décadas fazendo<br>do jeito difícil</h2>
+        <p class="lead" style="margin-top:var(--s-5)">
+          Em 1987 abrimos as portas com uma máquina de sorvete, uma receita de
+          família e a teimosia de não usar pré-pronto.
+        </p>
+        <p>
+          Continuamos assim. A base do gelato é feita aqui. A calda é feita aqui.
+          O waffle vai pra chapa na hora que você pede. Não é o caminho mais
+          rápido — é o único que entrega o sabor pelo qual as pessoas voltam.
+        </p>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="stat__num" data-count="37" data-suffix="+">0</div>
+            <div class="stat__label">Anos de casa</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num" data-count="40" data-suffix="+">0</div>
+            <div class="stat__label">Sabores</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num" data-count="4" data-decimal="9">0</div>
+            <div class="stat__label">Nota média</div>
+          </div>
+        </div>
+
+        <p style="margin-top:var(--s-6)">
+          <a class="link-arrow" href="#processo">
+            Conheça nosso processo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ CARDÁPIO ============ -->
+  <section class="section" id="cardapio">
+    <div class="container">
+
+      <div class="section-head section-head--center" data-reveal>
+        <span class="eyebrow">Cardápio</span>
+        <h2 class="h2">Os favoritos da casa</h2>
+        <p class="lead" style="margin-top:var(--s-4)">
+          Tudo preparado no momento do pedido. Escolha o seu e a gente cuida do resto.
+        </p>
+      </div>
+
+      <!-- Filtro por categoria -->
+      <div class="menu__toolbar" role="tablist" aria-label="Filtrar cardápio por categoria" data-reveal>
+        <button class="chip" role="tab" aria-selected="true"  data-filter="todos">Todos</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="gelados">Gelados</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="cafeteria">Cafeteria</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="doces">Doces</button>
+      </div>
+
+      <!--
+        ATENÇÃO: os preços abaixo são PLACEHOLDERS baseados na faixa observada
+        no quadro da loja. Substitua pelos valores reais antes de publicar.
+      -->
+      <div class="menu__grid" id="menuGrid">
+
+        <article class="card" data-cat="doces" data-reveal>
+          <div class="card__media">
+            <span class="pill pill--solid card__flag">Mais pedido</span>
+            <picture>
+              <source srcset="img/produto-profiterole-chocolate.webp" type="image/webp">
+              <img src="img/produto-profiterole-chocolate.png" alt="Profiterole de chocolate com calda quente" width="443" height="427" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <h3 class="h3 card__title">Profiterole de Chocolate</h3>
+          <p class="card__desc">Massa choux, sorvete de creme e calda de chocolate meio amargo servida quente.</p>
+          <div class="card__foot">
+            <p class="price"><span class="price__cur">R$</span><span class="price__val">24,90</span></p>
+            <a class="card__add" href="#pedido" aria-label="Pedir Profiterole de Chocolate">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gelados" data-reveal style="--reveal-delay:60ms">
+          <div class="card__media">
+            <picture>
+              <source srcset="img/produto-milkshake-morango.webp" type="image/webp">
+              <img src="img/produto-milkshake-morango.png" alt="Milkshake de morango com chantilly" width="469" height="460" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <h3 class="h3 card__title">Milkshake de Morango</h3>
+          <p class="card__desc">Morango fresco batido com nosso gelato de creme e finalizado com chantilly.</p>
+          <div class="card__foot">
+            <p class="price"><span class="price__cur">R$</span><span class="price__val">20,90</span></p>
+            <a class="card__add" href="#pedido" aria-label="Pedir Milkshake de Morango">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doces" data-reveal style="--reveal-delay:120ms">
+          <div class="card__media">
+            <picture>
+              <source srcset="img/produto-mousse-maracuja.webp" type="image/webp">
+              <img src="img/produto-mousse-maracuja.png" alt="Mousse de maracujá com calda da fruta" width="445" height="430" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <h3 class="h3 card__title">Mousse de Maracujá</h3>
+          <p class="card__desc">Leve, aerada e com a acidez certa. Calda feita com a polpa da fruta.</p>
+          <div class="card__foot">
+            <p class="price"><span class="price__cur">R$</span><span class="price__val">18,90</span></p>
+            <a class="card__add" href="#pedido" aria-label="Pedir Mousse de Maracujá">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gelados" data-reveal>
+          <div class="card__media">
+            <span class="pill pill--brand card__flag">Clássico</span>
+            <picture>
+              <source srcset="img/produto-taca-sorvete.webp" type="image/webp">
+              <img src="img/produto-taca-sorvete.png" alt="Taça de sorvete com calda, chantilly e biscoito" width="459" height="443" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <h3 class="h3 card__title">Taça Di Napoli</h3>
+          <p class="card__desc">Três bolas de gelato, calda à sua escolha, chantilly e biscoito canudo.</p>
+          <div class="card__foot">
+            <p class="price"><span class="price__cur">R$</span><span class="price__val">22,90</span></p>
+            <a class="card__add" href="#pedido" aria-label="Pedir Taça Di Napoli">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cafeteria" data-reveal style="--reveal-delay:60ms">
+          <div class="card__media">
+            <picture>
+              <source srcset="img/produto-frappe-caramelo.webp" type="image/webp">
+              <img src="img/produto-frappe-caramelo.png" alt="Frappé de caramelo gelado com chantilly" width="1135" height="1386" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <h3 class="h3 card__title">Frappé de Caramelo</h3>
+          <p class="card__desc">Espresso da casa, leite gelado e caramelo salgado batidos com gelo.</p>
+          <div class="card__foot">
+            <p class="price"><span class="price__cur">R$</span><span class="price__val">20,99</span></p>
+            <a class="card__add" href="#pedido" aria-label="Pedir Frappé de Caramelo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doces" data-reveal style="--reveal-delay:120ms">
+          <div class="card__media">
+            <picture>
+              <source srcset="img/produto-waffle.webp" type="image/webp">
+              <img src="img/produto-waffle.png" alt="Waffle belga dourado servido com manteiga" width="698" height="710" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <h3 class="h3 card__title">Waffle Belga</h3>
+          <p class="card__desc">Feito na chapa quando você pede. Crocante por fora, macio por dentro.</p>
+          <div class="card__foot">
+            <p class="price"><span class="price__cur">R$</span><span class="price__val">23,50</span></p>
+            <a class="card__add" href="#pedido" aria-label="Pedir Waffle Belga">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cafeteria" data-reveal>
+          <div class="card__media">
+            <span class="pill card__flag">Combo</span>
+            <picture>
+              <source srcset="img/produto-cafe-da-manha.webp" type="image/webp">
+              <img src="img/produto-cafe-da-manha.png" alt="Combo de café da manhã com pão, café e acompanhamentos" width="707" height="693" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <h3 class="h3 card__title">Café da Manhã Completo</h3>
+          <p class="card__desc">Café, pão na chapa, suco natural e um doce da vitrine. Servido até as 11h.</p>
+          <div class="card__foot">
+            <p class="price"><span class="price__cur">R$</span><span class="price__val">32,90</span></p>
+            <a class="card__add" href="#pedido" aria-label="Pedir Café da Manhã Completo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="menu__foot" data-reveal>
+        <a class="btn btn--ghost btn--lg" href="#pedido">Ver cardápio completo</a>
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ============ PROCESSO ============ -->
+  <section class="section process" id="processo">
+    <div class="container">
+
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Como fazemos</span>
+        <h2 class="h2">Nada aqui vem pronto</h2>
+      </div>
+
+      <div class="process__grid">
+
+        <article class="step" data-reveal>
+          <div class="step__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a5 5 0 0 1 5 5c0 3-5 8-5 8S7 10 7 7a5 5 0 0 1 5-5Z"/><path d="M5 20h14"/></svg>
+          </div>
+          <h3 class="h3">Ingrediente escolhido a dedo</h3>
+          <p>Fruta da estação, leite integral e chocolate de verdade. Se não passa no nosso teste, não entra na receita.</p>
+        </article>
+
+        <article class="step" data-reveal style="--reveal-delay:80ms">
+          <div class="step__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1 6a5 5 0 0 1-10 0Z"/><path d="M12 15v6"/><path d="M8 21h8"/></svg>
+          </div>
+          <h3 class="h3">Produzido na própria loja</h3>
+          <p>Base de gelato, caldas e massas saem da nossa cozinha toda manhã, em lotes pequenos.</p>
+        </article>
+
+        <article class="step" data-reveal style="--reveal-delay:160ms">
+          <div class="step__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <h3 class="h3">Montado na hora do pedido</h3>
+          <p>Waffle na chapa, calda quente, chantilly fresco. Você recebe do jeito que acabou de sair.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEPOIMENTOS ============ -->
+  <section class="section" id="depoimentos">
+    <div class="container">
+
+      <div class="section-head section-head--center" data-reveal>
+        <span class="eyebrow">Quem já provou</span>
+        <h2 class="h2">4,9 de 5 em avaliações</h2>
+      </div>
+
+      <div class="quotes__grid">
+
+        <blockquote class="quote" data-reveal>
+          <span class="stars" aria-label="5 de 5 estrelas">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+          </span>
+          <p class="quote__text">“O profiterole chegou com a calda ainda quente. Faz anos que venho aqui e nunca caiu o padrão.”</p>
+          <footer class="quote__by">
+            <span class="quote__avatar" aria-hidden="true">MR</span>
+            <span>
+              <span class="quote__name">Marina R.</span><br>
+              <span class="quote__meta">Cliente desde 2016</span>
+            </span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="quote" data-reveal style="--reveal-delay:80ms">
+          <span class="stars" aria-label="5 de 5 estrelas">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+          </span>
+          <p class="quote__text">“Melhor café da região, sem discussão. E o atendimento trata todo mundo como se fosse de casa.”</p>
+          <footer class="quote__by">
+            <span class="quote__avatar" aria-hidden="true">JC</span>
+            <span>
+              <span class="quote__name">João C.</span><br>
+              <span class="quote__meta">Avaliação no Google</span>
+            </span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="quote" data-reveal style="--reveal-delay:160ms">
+          <span class="stars" aria-label="5 de 5 estrelas">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.8 1.3 7L12 17.8 5.7 21.2 7 14.2 2 9.4l7-.9z"/></svg>
+          </span>
+          <p class="quote__text">“Levei a família toda no domingo. Todo mundo pediu coisa diferente e não sobrou nada na mesa.”</p>
+          <footer class="quote__by">
+            <span class="quote__avatar" aria-hidden="true">AS</span>
+            <span>
+              <span class="quote__name">Ana S.</span><br>
+              <span class="quote__meta">Avaliação no Google</span>
+            </span>
+          </footer>
+        </blockquote>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA FINAL ============ -->
+  <section class="section cta-band" id="pedido">
+    <div class="container">
+      <div class="cta-band__inner" data-reveal>
+        <h2 class="h2">Seu pedido sai em<br>cerca de 20 minutos</h2>
+        <p>Chame no WhatsApp, escolha o que quiser e a gente prepara na hora. Retirada na loja ou entrega em toda a região.</p>
+        <div class="cta-band__actions">
+          <!-- TODO: trocar 5500000000000 pelo número real com DDI+DDD -->
+          <a class="btn btn--light btn--lg" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.2 8.2 0 0 1 5.83 2.42 8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.53.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.1-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.65 4.21 3.72.59.25 1.05.4 1.4.52.59.19 1.13.16 1.55.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+            Pedir pelo WhatsApp
+          </a>
+          <a class="btn btn--ghost btn--lg" href="#contato">Ver endereço e horários</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contato">
+  <div class="container">
+
+    <div class="footer__grid">
+
+      <div>
+        <span class="logo">
+          <span class="logo__main">Di Napoli</span>
+          <span class="logo__sub">Sabores</span>
+        </span>
+        <p class="footer__about">
+          Sorveteria e cafeteria artesanal. Tradição italiana, produção própria e
+          atendimento de bairro desde 1987.
+        </p>
+        <div class="socials">
+          <a class="social" href="#" aria-label="Instagram da Di Napoli Sabores">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a class="social" href="#" aria-label="Facebook da Di Napoli Sabores">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1Z"/></svg>
+          </a>
+          <a class="social" href="https://wa.me/5500000000000" target="_blank" rel="noopener" aria-label="WhatsApp da Di Napoli Sabores">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm4.52 14.15c-.2.58-1.19 1.11-1.67 1.18-.42.06-.96.09-1.55-.1-.35-.12-.81-.27-1.4-.52-2.47-1.07-4.08-3.55-4.21-3.72-.12-.16-1-1.33-1-2.54s.63-1.8.86-2.05c.22-.25.49-.31.65-.31h.48c.15.01.36-.05.56.43.2.5.7 1.72.76 1.84.06.13.11.27.02.44-.08.16-.12.26-.25.41-.12.15-.26.33-.37.44-.12.12-.25.25-.1.5.14.25.64 1.06 1.38 1.72.94.84 1.74 1.1 1.99 1.23.24.12.38.1.53-.06.14-.17.62-.73.78-.97.17-.25.33-.21.56-.13.22.09 1.44.69 1.69.81.25.12.41.18.47.29.06.11.06.6-.15 1.18Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Navegação</h3>
+        <ul class="footer__list">
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#processo">Como fazemos</a></li>
+          <li><a href="#depoimentos">Avaliações</a></li>
+          <li><a href="#pedido">Fazer pedido</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Horários</h3>
+        <ul class="footer__list">
+          <li>Segunda a quinta<br>11h — 22h</li>
+          <li>Sexta e sábado<br>11h — 23h</li>
+          <li>Domingo<br>13h — 22h</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Contato</h3>
+        <ul class="footer__list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Rua dos Sabores, 123<br>Centro — sua cidade</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.2-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.8 2Z"/></svg>
+            <a href="tel:+550000000000">(00) 0000-0000</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg>
+            <a href="mailto:contato@dinapolisabores.com.br">contato@dinapolisabores.com.br</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="year">2026</span> Di Napoli Sabores. Todos os direitos reservados.</p>
+      <p>CNPJ 00.000.000/0001-00</p>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ============ BARRA DE PEDIDO (MOBILE) ============ -->
+<div class="order-bar" id="orderBar">
+  <div class="order-bar__info">
+    <div class="order-bar__label">Aberto agora · entrega ~20min</div>
+    <div class="order-bar__value">Peça sem sair de casa</div>
+  </div>
+  <a class="btn btn--brand" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir agora</a>
+</div>
+
+<!-- ============ SEO: dados estruturados ============ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "IceCreamShop",
+  "name": "Di Napoli Sabores",
+  "description": "Sorveteria e cafeteria artesanal com produção própria desde 1987.",
+  "image": "img/equipe-di-napoli.png",
+  "foundingDate": "1987",
+  "priceRange": "$$",
+  "servesCuisine": ["Sorvetes", "Cafeteria", "Sobremesas"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua dos Sabores, 123",
+    "addressLocality": "Centro",
+    "addressCountry": "BR"
+  },
+  "telephone": "+55-00-0000-0000",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "120"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "11:00", "closes": "22:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "11:00", "closes": "23:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "13:00", "closes": "22:00" }
+  ]
+}
+</script>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
